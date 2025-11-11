@@ -1,0 +1,1116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="cuento1" version="0.1.3">
+ <settings>
+  <title>CUENTO</title>
+  <revision description="created" date="4/3/19" />
+  <author name="YESSICA CENCIA QUISPE" rol="PROFESORA DE INNOVCIÓN PEDAGÓGICA" />
+  <descriptors />
+  <eventSounds>
+   <sound id="actionError" file="vuelveintentarlo.mp3" />
+   <sound id="actionOk" file="muybiensigueadelante.mp3" />
+  </eventSounds>
+  <cover file="project-cover.jpg" />
+  <thumb file="project-thumb.jpg" />
+  <icon16 file="favicon.ico" />
+  <icon72 file="icon-72.png" />
+  <icon192 file="icon-192.png" />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es" />
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="INICIAL" />
+  <item name="1" />
+  <item name="2" />
+  <item name="3" />
+  <item name="4" />
+  <item name="5" />
+  <item name="6" />
+  <item name="7COMP" />
+  <item name="8IDENTI" />
+  <item name="9IDENT" />
+  <item name="10 IDEN" />
+  <item name="11IDENT" />
+  <item name="11EXPLO_2" />
+  <item name="12 IDEN" />
+  <item name="13 IDEN" />
+  <item name="10puzz" />
+  <item name="ROMPE" />
+  <item name="11EXPLO" />
+  <item name="MEMO" />
+  <item name="14 SOPA" />
+  <item name="ESCRITA" />
+  <item name="15cru" />
+ </sequence>
+ <activities>
+  <activity class="@panels.InformationScreen" name="1" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <color background="0xCCFFCC" />
+     </style>
+     <p>Un día un ratoncito encontró un huevo en la maleza y pensó:</p>
+     <p>¿Quién será su mamá?</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="1RATON.png">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+  <activity class="@panels.Identify" name="10 IDEN" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>¿A QUIEN LE PREGUNTÓ PRIMERO?</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>EXCELENTE</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="2" cols="3" border="false" image="3PRE.png" id="primary">
+    <style />
+    <shaper class="@Holes" cols="3" rows="2">
+     <shape comment="0">rectangle:0.321667,0.005,0.323333,0.995</shape>
+    </shaper>
+    <ids>1</ids>
+   </cells>
+   <cells rows="2" cols="3" cellWidth="50.0" cellHeight="30.0" border="true" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="3" rows="2">
+     <shape comment="0">rectangle:0.321667,0.005,0.323333,0.995</shape>
+    </shaper>
+    <cell>
+     <p>A LA GALLINA</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" />
+  </activity>
+  <activity class="@puzzles.DoublePuzzle" name="10puzz" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>ORDENA LA SECUENCIA DEL CUENTO</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>MUY BIEN</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="6" cellWidth="126.0" cellHeight="169.0" border="true">
+    <style />
+    <shaper class="@Rectangular" cols="6" rows="1" />
+    <cell image="1RATON.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell image="2GALLINA.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell image="3PATO.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell image="4PALO.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell image="5TOR.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell image="6 SER.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+   </cells>
+   <scramble times="31" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="11EXPLO_2" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>UNE LOS NOMBRES CON SUS PERSONAJES</p>
+    </cell>
+    <cell type="final">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <color background="0xCCFFCC" />
+     </style>
+     <p>EXCELENTE LO HICISTE BIEN</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="228.0" cellHeight="120.0" border="true" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell id="0" image="1RATON.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell id="1" image="2GALLINA.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell id="2" image="3PATO.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell id="3" image="4PALO.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell id="4" image="5TOR.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell id="5" image="6 SER.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+   </cells>
+   <cells rows="2" cols="3" cellWidth="224.0" cellHeight="101.0" border="true" id="secondary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>RATÓN</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>GALLINA</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>PATA</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>PALOMA</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>TORTUGA</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>SERPIENTE</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" secondary="true" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@panels.Explore" name="11EXPLO" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>HAZ CLIC EN CADA FIGURA PARA CONOCER A LOS PERSONAJES</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="228.0" cellHeight="120.0" border="true" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell id="0" image="1RATON.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell id="1" image="2GALLINA.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell id="2" image="3PATO.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell id="3" image="4PALO.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell id="4" image="5TOR.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell id="5" image="6 SER.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+   </cells>
+   <cells rows="2" cols="3" cellWidth="224.0" cellHeight="101.0" border="true" id="secondary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>RATÓN</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>GALLINA</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>PATA</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>PALOMA</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>TORTUGA</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="24" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>SERPIENTE</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@panels.Identify" name="11IDENT" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <color background="0xCCFFCC" />
+     </style>
+     <p>EL RATONCITO SUBIO AL ARBOL A PREGUNARLE A LA</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>PERFECTO</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="2" cols="3" border="false" image="4 PREG.png" id="primary">
+    <style />
+    <shaper class="@Holes" cols="3" rows="2">
+     <shape comment="0">rectangle:0.001667,0.005,0.348333,0.995</shape>
+    </shaper>
+    <ids>1</ids>
+   </cells>
+   <cells rows="2" cols="3" cellWidth="50.0" cellHeight="30.0" border="true" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="3" rows="2">
+     <shape comment="0">rectangle:0.001667,0.005,0.348333,0.995</shape>
+    </shaper>
+    <cell>
+     <p>A LA PALOMA</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" />
+  </activity>
+  <activity class="@panels.Identify" name="12 IDEN" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>¿DE QUIEN ERA EL HUEVO?</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>MUY BIEN</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="2" cols="3" border="false" image="5 RE.png" id="primary">
+    <style />
+    <shaper class="@Holes" cols="3" rows="2">
+     <shape comment="0">rectangle:0.001667,0.005,0.321667,0.995</shape>
+    </shaper>
+    <ids>1</ids>
+   </cells>
+   <cells rows="2" cols="3" cellWidth="50.0" cellHeight="30.0" border="true" id="solvedPrimary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell>
+     <p>SERPIENTE</p>
+    </cell>
+    <cell />
+    <cell />
+    <cell />
+    <cell />
+    <cell />
+   </cells>
+   <scramble times="31" primary="true" />
+  </activity>
+  <activity class="@panels.Identify" name="13 IDEN" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>¿CÓMO ESTABA LA SERPIENTE ANTES DE VER SU HUEVO?</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>ERES GENIAL</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="2" cols="3" border="false" image="6 PE.png" id="primary">
+    <style />
+    <shaper class="@Holes" cols="3" rows="2">
+     <shape comment="0">rectangle:0,0,0.501266,0.990099</shape>
+    </shaper>
+    <ids>1</ids>
+   </cells>
+   <cells rows="2" cols="3" cellWidth="50.0" cellHeight="30.0" border="true" id="solvedPrimary">
+    <style />
+    <cell>
+     <p>TRISTE</p>
+    </cell>
+    <cell />
+    <cell />
+    <cell />
+    <cell />
+    <cell />
+   </cells>
+   <scramble times="31" primary="true" />
+  </activity>
+  <activity class="@textGrid.WordSearch" name="14 SOPA" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>BUSCA LOS PERSONAJES DEL CUENTO: RATON, PALOMA, PATA, GALLINA, SERPIENTE, TORTUGA</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>PERFECTO</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <textGrid rows="11" columns="10" cellWidth="52.0" cellHeight="42.0" border="true">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <text>
+     <row>ABC*******P</row>
+     <row>SERPIENTE*U</row>
+     <row>GHAT******T</row>
+     <row>**T*******O</row>
+     <row>**O**PATA*R</row>
+     <row>**N*******T</row>
+     <row>PALOMA****U</row>
+     <row>**********G</row>
+     <row>****GALLINA</row>
+     <row>***********</row>
+    </text>
+   </textGrid>
+   <clues>
+    <clue id="0">RATON</clue>
+    <clue id="1">SERPIENTE</clue>
+    <clue id="2">PALOMA</clue>
+    <clue id="3">GALLINA</clue>
+    <clue id="4">TORTUGA</clue>
+    <clue id="5">PATA</clue>
+   </clues>
+   <cells rows="3" cols="2" cellWidth="93.0" cellHeight="79.0" border="true" id="secondary">
+    <style />
+    <shaper class="@Rectangular" cols="2" rows="3" />
+    <cell image="1RATON.png" />
+    <cell image="6 SER.png" />
+    <cell image="4PALO.png" />
+    <cell image="2GALLINA.png" />
+    <cell image="5TOR.png" />
+    <cell image="3PATO.png" />
+   </cells>
+   <layout position="AB" />
+  </activity>
+  <activity class="@textGrid.CrossWord" name="15cru" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <color background="0xCCFFCC" />
+     </style>
+     <p>COMPLETA EL CRUCIGRAMA</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>¡QUE INTELIGENTE ERES!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <textGrid rows="10" columns="12" cellWidth="37.0" cellHeight="33.0" border="true">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <text>
+     <row>**********</row>
+     <row>**R****P**</row>
+     <row>*GALLINA**</row>
+     <row>**T*S**L**</row>
+     <row>**O*E**O**</row>
+     <row>**N*R**M**</row>
+     <row>****PATA**</row>
+     <row>****I*****</row>
+     <row>****E*****</row>
+     <row>****N*****</row>
+     <row>****T*****</row>
+     <row>****E*****</row>
+    </text>
+   </textGrid>
+   <cells rows="1" cols="3" cellWidth="200.0" cellHeight="60.0" border="true" id="acrossClues">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell id="11" item="1" />
+    <cell id="11" item="0" />
+    <cell id="10" item="1" />
+    <cell id="10" item="0" />
+    <cell id="9" item="1" />
+    <cell id="9" item="0" />
+    <cell id="8" item="1" />
+    <cell id="8" item="0" />
+    <cell id="7" item="1" />
+    <cell id="7" item="0" />
+    <cell id="0" item="0" />
+    <cell id="6" item="0" image="3PATO.png" />
+    <cell id="6" item="1" />
+    <cell id="1" item="2" />
+    <cell id="1" item="1" />
+    <cell id="2" item="1" />
+    <cell id="5" item="3" />
+    <cell id="5" item="1" />
+    <cell id="5" item="2" />
+    <cell id="5" item="0" />
+    <cell id="4" item="3" />
+    <cell id="4" item="1" />
+    <cell id="4" item="2" />
+    <cell id="4" item="0" />
+    <cell id="3" item="3" />
+    <cell id="3" item="1" />
+    <cell id="3" item="2" />
+    <cell id="3" item="0" />
+    <cell id="2" item="0" image="2GALLINA.png" />
+    <cell id="1" item="0" />
+    <cell id="0" />
+    <cell id="1" />
+    <cell id="2" />
+   </cells>
+   <cells rows="1" cols="3" cellWidth="200.0" cellHeight="60.0" border="true" id="downClues">
+    <style />
+    <cell id="9" item="0" />
+    <cell id="8" item="0" />
+    <cell id="7" item="1" />
+    <cell id="7" item="0" image="4PALO.png" />
+    <cell id="0" item="0" />
+    <cell id="6" item="2" />
+    <cell id="6" item="1" />
+    <cell id="6" item="0" />
+    <cell id="5" item="2" />
+    <cell id="5" item="1" />
+    <cell id="5" item="0" />
+    <cell id="4" item="0" image="6 SER.png" />
+    <cell id="4" item="0" />
+    <cell id="3" item="1" />
+    <cell id="3" item="0" />
+    <cell id="2" item="0" image="1RATON.png" />
+    <cell id="1" item="0" />
+    <cell id="1" item="0" />
+    <cell id="0" />
+    <cell id="1" />
+    <cell id="2" />
+   </cells>
+   <layout position="AB" />
+  </activity>
+  <activity class="@panels.InformationScreen" name="2" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>Fue  a la granja a preguntar a la gallina. La gallina le dijo que no era de ella.</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="2GALLINA.png">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+  <activity class="@panels.InformationScreen" name="3" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>Después, fue a la laguna a preguntarle a la pata. La pata le dijo que no era de ella.</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="3PATO.png">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+  <activity class="@panels.InformationScreen" name="4" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>El ratoncito subió al árbol a preguntarle a la paloma. La paloma le dijo que no era de ella.</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="4PALO.png">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+  <activity class="@panels.InformationScreen" name="5" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>Entonces, buscó en el bosque a la tortuga. La tortuga le dijo que no era de ella, pero que sí conocía a su mamá.</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="5TOR.png">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+  <activity class="@panels.InformationScreen" name="6" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>Finalmente, la tortuga fue con el ratoncito a buscar a la serpiente.</p>
+     <p>Ella estaba triste, porque se había perdido su huevito. Cuando lo vio se puso muy contenta y les agradeció al ratoncito y a la tortuga.</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="6 SER.png">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+  <activity class="@panels.InformationScreen" name="7COMP" code="">
+   <description />
+   <messages />
+   <settings margin="8" report="false">
+    <container bgColor="0x99FF99">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x99FF99" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="460.0" cellHeight="173.0" border="true">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <style borderStroke="3.0" markerStroke="3.0">
+      <font family="Bodoni Bk BT" size="48" bold="true" />
+      <color foreground="0xCC3300" background="0x99FFCC" border="0xCC3300" />
+     </style>
+     <p>COMPRENSION DE LECTURA</p>
+    </cell>
+   </cells>
+  </activity>
+  <activity class="@panels.Identify" name="8IDENTI" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>¿QUE ENCONTRO EL RATONCITO? HAZ CLIC EN LA FIGURA</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>PERFECTO</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="3" border="false" image="1PRE.png" id="primary">
+    <style />
+    <shaper class="@Holes" cols="3" rows="1">
+     <shape comment="0">rectangle:0.345,0,0.31,1</shape>
+    </shaper>
+    <ids>1</ids>
+   </cells>
+   <cells rows="1" cols="3" cellWidth="50.0" cellHeight="30.0" border="true" id="solvedPrimary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell>
+     <p>UN HUEVO</p>
+    </cell>
+    <cell />
+    <cell />
+   </cells>
+   <scramble times="31" primary="true" />
+  </activity>
+  <activity class="@panels.Identify" name="9IDENT" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>¿DONDE ENCONTRO EL HUEVO EL RATÓN?</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>ERES INTELIGENTE</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="3" border="false" image="2 PRE.png" id="primary">
+    <style />
+    <shaper class="@Holes" cols="3" rows="1">
+     <shape comment="0">rectangle:0.646667,0,0.353333,1</shape>
+    </shaper>
+    <ids>1</ids>
+   </cells>
+   <cells rows="1" cols="3" cellWidth="50.0" cellHeight="30.0" border="true" id="solvedPrimary">
+    <style />
+    <cell>
+     <p>EN LA MALEZA</p>
+    </cell>
+    <cell />
+    <cell />
+   </cells>
+   <scramble times="31" primary="true" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="ESCRITA" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>ESCRIBE EL NOMBRE DE LOS PERSONAJES DEL CUENTO</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>BIEN</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="6" cellWidth="157.0" cellHeight="175.0" border="false" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="6" rows="1" />
+    <cell txtAlign="middle,bottom" image="1RATON.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>RATON</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="2GALLINA.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>GALLINA</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="3PATO.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>PATO</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="4PALO.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>PALOMA</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="6 SER.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+     <p>SERPIENTE</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="5TOR.png">
+     <style>
+      <font family="Arial" size="18" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>TORTUGA</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="6" cellWidth="256.0" cellHeight="91.0" border="true" id="answers">
+    <style />
+    <shaper class="@Rectangular" cols="6" rows="1" />
+    <cell>
+     <style>
+      <font family="Arial" size="26" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>RATON</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="26" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>GALLINA</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="26" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>PATO</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="26" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>PALOMA</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="26" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>SERPIENTE</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Arial" size="26" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>TORTUGA</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@memory.MemoryGame" name="MEMO" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>RESUELVE LA ACTIVIDAD DE MEMORIA</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>MUY BIEN</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="218.0" cellHeight="186.0" border="true" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="1RATON.png" />
+    <cell image="2GALLINA.png" />
+    <cell image="3PATO.png" />
+    <cell image="4PALO.png">
+     <style>
+      <color background="0xFFFFFF" />
+     </style>
+    </cell>
+    <cell image="5TOR.png">
+     <style />
+    </cell>
+    <cell image="6 SER.png" />
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@puzzles.DoublePuzzle" name="ROMPE" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>ARMA LA ROMPECABEZA</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>MUY BIEN</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xCCFFCC">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="2" cols="3" border="true" image="6 SER.png">
+    <style />
+    <shaper class="@ClassicJigSaw" cols="3" rows="2" />
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@panels.InformationScreen" name="INICIAL" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xCCFFCC" />
+     </style>
+     <p>DE QUE TRATARÁ EL TEXTO</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0x99FF99">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCFFCC" border="true" />
+    <skin file="@orange.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="BUSCANDO UNA MAMÁ.png">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="favicon.ico" file="favicon-cuento1.ico" />
+  <media name="project-cover.jpg" file="project-cover-cuento1.jpg" />
+  <media name="project-thumb.jpg" file="project-thumb-cuento1.jpg" />
+  <media name="muybiensigueadelante.mp3" file="muybiensigueadelante-cuento1.mp3" />
+  <media name="vuelveintentarlo.mp3" file="vuelveintentarlo-cuento1.mp3" />
+  <media name="1PRE.png" file="1pre-cuento1-cuento1-cuento1.png" />
+  <media name="1RATON.png" file="1raton-cuento1-cuento1-cuento1.png" />
+  <media name="2 PRE.png" file="2_pre-cuento1-cuento1-cuento1.png" />
+  <media name="2GALLINA.png" file="2gallina-cuento1-cuento1-cuento1.png" />
+  <media name="3PATO.png" file="3pato-cuento1-cuento1-cuento1.png" />
+  <media name="3PRE.png" file="3pre-cuento1-cuento1-cuento1.png" />
+  <media name="4 PREG.png" file="4_preg-cuento1-cuento1-cuento1.png" />
+  <media name="4PALO.png" file="4palo-cuento1-cuento1-cuento1.png" />
+  <media name="5 RE.png" file="5_re-cuento1-cuento1-cuento1.png" />
+  <media name="5TOR.png" file="5tor-cuento1-cuento1-cuento1.png" />
+  <media name="6 PE.png" file="6_pe-cuento1-cuento1-cuento1.png" />
+  <media name="6 SER.png" file="6_ser-cuento1-cuento1-cuento1.png" />
+  <media name="BUSCANDO UNA MAMÁ.png" file="buscando_una_mama.png" />
+  <media name="icon-192.png" file="icon-192-cuento1.png" />
+  <media name="icon-72.png" file="icon-72-cuento1.png" />
+ </mediaBag>
+</JClicProject>
+
